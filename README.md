@@ -87,8 +87,3 @@ local-knowledge-assistant/
 └── [project documentation files]
 ```
 
-The layout is a target, not a claim that all directories or modules already exist.
-
-## Privacy warning
-
-Do not commit `.env`, API keys, uploaded documents, Chroma persistence data, database dumps, or user chat data. Cloud inference must remain opt-in and must send only the minimum required context.
